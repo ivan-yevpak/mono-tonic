@@ -54,7 +54,7 @@ h3{margin:0;font-size:21px;line-height:1.2}
 .price s{display:none}
 .item p{margin:0;color:var(--m);font-size:16px}
 .next{background:var(--l);color:var(--d)}
-.next .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;align-items:stretch}
+.next .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:24px;align-items:stretch}
 .next .card{background:var(--d);color:var(--p);padding:28px;display:flex;gap:20px;align-items:center}
 .next .card p{margin:0;color:var(--m)}
 .next h3{margin-bottom:4px}
@@ -85,7 +85,8 @@ footer .c{margin-inline-start:auto}
 <div class="menu" id="list"></div>
 </div></section>
 <section class="next" id="next"><div class="wrap">
-<div><h2>Next round</h2><p>Two new games are being mixed right now.</p></div>
+<div><h2>Next round</h2><p>A music tracker and two new games are being mixed right now.</p></div>
+<div class="card" id="n0"></div>
 <div class="card" id="n1"></div>
 <div class="card" id="n2"></div>
 </div></section>
@@ -100,7 +101,7 @@ footer .c{margin-inline-start:auto}
 <script src="games.js"></script>
 <script>
 document.getElementById('list').innerHTML=games.map(([n,d,p,s])=>`<a class="item" href="${url(s)}">${clip(n,s)}<div class="b"><div class="t"><h3>${n}</h3><span class="dots"></span><span class="price${p==='Free'?' free':''}">${p}</span></div><p>${d}</p></div></a>`).join('');
-const soon=[["n1","Spellwinder","A roguelike for Playdate.","record"],["n2","Mainspring","A clockwork puzzle game.","hourglass"]];
+const soon=[["n0","Crankstep","A pocket music tracker. Eight tracks, built-in synths, and the crank sweeps the filters.","steps"],["n1","Spellwinder","A roguelike for Playdate.","record"],["n2","Mainspring","A clockwork puzzle game.","hourglass"]];
 for(const [id,n,d,k] of soon)document.getElementById(id).innerHTML=`${ico(k,56,'#c6f432')}<div><h3>${n}</h3><p>${d}</p></div>`;
 clips(document.getElementById('motion'));
 </script>
