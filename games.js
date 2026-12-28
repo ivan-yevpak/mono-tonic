@@ -6,8 +6,9 @@ const sale=Date.now()<Date.UTC(2026,11,31,12);
 const winter=Date.now()<Date.UTC(2027,0,5,18);
 const half=full=>winter?` ${full}, half price until 5 January.`:"";
 const price=(full,cut)=>winter?`<s>${full}</s> ${cut}`:full;
-// title, menu line, price, slug, icon, press paragraph
+// title, menu line, price, slug, icon, press paragraph, languages if not both
 const games=[
+["Crankstep","Not a game: a pocket music tracker. Eight tracks, synths, samples and your own mic recordings. Tilt, shake and crank the sound.","$3.99","crankstep","steps","A music tracker for Playdate. Write notes in 16-step phrases, chain them into songs, then play them by hand: tilt the console, shake it and turn the crank. Eight tracks, synth, FM, granular sound, samples from your own microphone, and export to WAV and MIDI. An early version, still growing.","English"],
 ["Roadside Putt","Crank-aimed mini golf along Route 66. 30 holes, ramps, windmills, two-player pass-and-play."+half("$1.99"),price("$1.99","$0.99"),"roadside-putt","flag","Crank-aimed mini golf in a Route 66 roadside park. Ramps launch the ball over roads, sand and windmill blades across 30 holes. Aim with the crank, tilt the console to steer while the ball rolls, hold B to brake. Pro mode, a pass-and-play duel and a ghost of your best line."],
 ["Jukebox Putt","Mini golf in a 1950s soda fountain, with moving dance floors and spinning records."+half("$1.99"),price("$1.99","$0.99"),"jukebox-putt","record","30 holes of mini golf in a 1950s soda fountain, where the course keeps time with the jukebox. Dance-floor tiles drop out and records spin on the beat, so when you putt matters as much as where. Pro mode, a pass-and-play duel and a ghost of your best line."],
 ["Space Golf 2","60 holes in orbit with a charged ball. Flip polarity to bend its path."+half("$1.99"),price("$1.99","$0.99"),"space-golf-2","planet","60 holes of mini golf in space across 10 worlds, now with a charged ball. Press B while aiming to flip its polarity, and the magnets that pushed you into the void pull you in instead. Solar-wind fans, comets and cups that wander."],
